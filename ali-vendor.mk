@@ -523,7 +523,6 @@ PRODUCT_PACKAGES += \
     com.fingerprints.extension@1.0 \
     android.hardware.gatekeeper@1.0-impl-qti \
     android.hardware.keymaster@3.0-impl-qti \
-    audio.primary.msm8953.mot \
     camera.msm8953 \
     gatekeeper.msm8953 \
     keystore.msm8953 \
