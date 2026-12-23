@@ -393,8 +393,6 @@ PRODUCT_PACKAGES += \
     CneApp \
     TimeService \
     QtiTelephonyService \
-    datastatusnotification \
-    ims \
     qcrilmsgtunnel \
     com.qti.location.sdk \
     com.qti.snapdragon.sdk.display \
